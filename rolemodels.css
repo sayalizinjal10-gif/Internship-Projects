@@ -1,0 +1,37 @@
+body {
+    background-color: #ffe6f0; /* Light pink background */
+    font-family: georgia, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #c2185b;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.role-model {
+    background-color: #ffffff;
+    border: 2px solid #f8bbd0;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: left; /* Text stretches and looks natural */
+}
+
+.role-model h2 {
+    color: #ad1457;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.role-model p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333333;
+    text-align: justify; /* Even spacing across the lines */
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 2 - Block Level Elements</title>
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            font-size: 20px;
+            background-color: #f4faff;
+            padding: 20px;
+        }
+        h1 {
+            color: darkblue;
+            text-decoration: underline;
+        }
+        h2 {
+            color: darkgreen;
+            margin-top: 30px;
+        }
+        .example {
+            background-color: #e6f2ff;
+            padding: 10px;
+            border-left: 4px solid #1a75ff;
+            margin: 10px 0;
+        }
+        code {
+            background-color: #f1f1f1;
+            padding: 2px 4px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Block Level Elements</h1>
+
+    <h2>What is a Block-Level Element?</h2>
+    <p>
+        A block-level element occupies the full width of its parent container, starting on a new line by default. 
+        These elements structure the layout of a webpage by creating visually distinct sections.
+        Common examples include <code>&lt;p&gt;</code>, <code>&lt;div&gt;</code>, <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>, 
+        <code>&lt;ul&gt;</code>, <code>&lt;table&gt;</code>, etc.
+    </p>
+
+    <h2>Paragraph Tag</h2>
+    <p>
+        The paragraph tag <code>&lt;p&gt;</code> is a block-level element used to define a section of text.  
+        It automatically adds space before and after the content.  
+        Paragraphs make content easy to read and visually separated.
+    </p>
+    <div class="example">
+        <p>This is an example of a paragraph using the &lt;p&gt; tag.</p>
+    </div>
+
+    <h2>Heading Tags</h2>
+    <p>
+        HTML provides six levels of heading tags: <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>.  
+        <code>&lt;h1&gt;</code> defines the most important heading, while <code>&lt;h6&gt;</code> is the least important.  
+        They are block-level elements and help organize content with visual hierarchy.
+    </p>
+    <div class="example">
+        <h3>This is an example of a heading using the &lt;h3&gt; tag.</h3>
+    </div>
+
+    <h2>Div Tag</h2>
+    <p>
+        The <code>&lt;div&gt;</code> tag is a generic block-level container used to group HTML elements together.  
+        It's commonly used with CSS for layout and styling purposes.
+    </p>
+    <div class="example">
+        <div>This is content inside a &lt;div&gt; block.</div>
+    </div>
+
+    <h2>Unordered List Tag</h2>
+    <p>
+        The <code>&lt;ul&gt;</code> tag defines an unordered (bulleted) list, and <code>&lt;li&gt;</code> represents each list item.  
+        Both are block-level elements and useful for displaying grouped items.
+    </p>
+    <div class="example">
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </div>
+
+    <h2>Table Tag</h2>
+    <p>
+        The <code>&lt;table&gt;</code> tag is used to represent tabular data in rows and columns.  
+        It contains other block-level tags like <code>&lt;tr&gt;</code> (row), <code>&lt;th&gt;</code> (header cell), and <code>&lt;td&gt;</code> (data cell).
+    </p>
+    <div class="example">
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>95</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2>All Heading Tags Example</h2>
+    <p>Below is how all heading tags look from <code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code>:</p>
+    <div class="example">
+        <h1>This is &lt;h1&gt; heading</h1>
+        <h2>This is &lt;h2&gt; heading</h2>
+        <h3>This is &lt;h3&gt; heading</h3>
+        <h4>This is &lt;h4&gt; heading</h4>
+        <h5>This is &lt;h5&gt; heading</h5>
+        <h6>This is &lt;h6&gt; heading</h6>
+    </div>
+
+</body>
+</html>

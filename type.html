@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Registration Form - Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-light">
+
+  <div class="container mt-5">
+
+    <!-- Heading inside a table with shadow -->
+    <table class="table table-bordered shadow text-center">
+      <tr>
+        <td class="bg-primary text-white">
+          <h2 class="mb-0"><b>Student Registration Form</b></h2>
+        </td>
+      </tr>
+    </table>
+
+    <!-- Form with light blue background and dark blue border -->
+    <form
+      class="border p-4 rounded shadow"
+      style="background-color: #d6f0ff; border: 4px solid #04223d;"
+    >
+
+      <!-- Full Name -->
+      <div class="mb-3">
+        <label for="fullName" class="form-label"><b>Full Name</b></label>
+        <input
+          type="text"
+          class="form-control"
+          id="fullName"
+          placeholder="Enter your full name"
+          required
+        />
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <label for="email" class="form-label"><b>Email address</b></label>
+        <input
+          type="email"
+          class="form-control"
+          id="email"
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3">
+        <label for="password" class="form-label"><b>Password</b></label>
+        <input
+          type="password"
+          class="form-control"
+          id="password"
+          placeholder="Enter your password"
+          required
+        />
+      </div>
+
+      <!-- Gender -->
+      <div class="mb-3">
+        <label class="form-label"><b>Gender</b></label>
+        <div>
+          <div class="form-check form-check-inline">
+            <input
+              class="form-check-input"
+              type="radio"
+              name="gender"
+              id="male"
+              value="Male"
+              required
+            />
+            <label class="form-check-label" for="male">Male</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input
+              class="form-check-input"
+              type="radio"
+              name="gender"
+              id="female"
+              value="Female"
+            />
+            <label class="form-check-label" for="female">Female</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Date of Birth -->
+      <div class="mb-3">
+        <label for="dob" class="form-label"><b>Date of Birth</b></label>
+        <input type="date" class="form-control" id="dob" required />
+      </div>
+
+      <!-- Phone Number -->
+      <div class="mb-3">
+        <label for="phone" class="form-label"><b>Phone Number</b></label>
+        <input
+          type="tel"
+          class="form-control"
+          id="phone"
+          placeholder="Enter phone number"
+          required
+        />
+      </div>
+
+      <!-- Course -->
+      <div class="mb-3">
+        <label for="course" class="form-label"><b>Select Course</b></label>
+        <select class="form-select" id="course" required>
+          <option value="">-- Select Course --</option>
+          <option>Bachelor of Science</option>
+          <option>Bachelor of Arts</option>
+          <option>Bachelor of Commerce</option>
+          <option>Bachelor of Computer Applications</option>
+        </select>
+      </div>
+
+      <!-- Skills -->
+      <div class="mb-3">
+        <label class="form-label"><b>Skills</b></label>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="html" value="HTML" />
+          <label class="form-check-label" for="html">HTML</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="css" value="CSS" />
+          <label class="form-check-label" for="css">CSS</label>
+        </div>
+        <div class="form-check">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            id="js"
+            value="JavaScript"
+          />
+          <label class="form-check-label" for="js">JavaScript</label>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div class="mb-3">
+        <label for="address" class="form-label"><b>Address</b></label>
+        <textarea
+          class="form-control"
+          id="address"
+          rows="3"
+          placeholder="Enter your address"
+        ></textarea>
+      </div>
+
+      <!-- File Upload -->
+      <div class="mb-3">
+        <label for="photo" class="form-label"><b>Upload Photo</b></label>
+        <input class="form-control" type="file" id="photo" />
+      </div>
+
+      <!-- Submit Button -->
+      <div class="text-center">
+        <button type="submit" class="btn btn-primary">Register</button>
+        <button type="reset" class="btn btn-secondary">Reset</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

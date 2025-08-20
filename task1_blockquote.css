@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3faff;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #004080;
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2 {
+    color: #0066cc;
+    margin-top: 25px;
+}
+
+blockquote {
+    background-color: #e0f0ff;
+    border-left: 5px solid #3399ff;
+    padding: 15px;
+    font-style: italic;
+    margin: 10px 0;
+}
+
+address {
+    font-style: normal;
+    background-color: #fff9e6;
+    padding: 10px;
+    border-left: 4px solid #ffcc00;
+}
+
+abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+q {
+    quotes: "“" "”";
+    color: #333;
+}
+
+bdo {
+    background-color: #ffe6e6;
+    padding: 3px 6px;
+    display: inline-block;
+}

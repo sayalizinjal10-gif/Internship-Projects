@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 - Companion and Standalone Tags</title>
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            font-size: 20px;
+            background-color: #f0f8ff;
+            padding: 20px;
+        }
+        h1 {
+            color: darkgreen;
+            text-decoration: underline;
+        }
+        h2 {
+            color: navy;
+            margin-top: 30px;
+        }
+        .example {
+            background-color: #e0f7fa;
+            padding: 10px;
+            border-left: 4px solid #00796b;
+            margin: 10px 0;
+        }
+        code {
+            background-color: #eee;
+            padding: 2px 4px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>    Companion and Standalone Tags</h1>
+
+    <h2>Companion (Paired) Tags</h2>
+    <p>Companion tags in HTML always appear in pairs — an opening tag and a closing tag.  
+       They are used to enclose content that should be styled or structured in a specific way.  
+       The content is placed between the start and end tag.  
+       For example, to make text bold, you use the <code>&lt;b&gt;</code> and <code>&lt;/b&gt;</code> tags.
+    </p>
+    <div class="example">
+        <b>This is bold text using a companion tag.</b><br>
+        <p>This is a paragraph using a paired tag.</p>
+    </div>
+
+    <h2>Standalone (Self-Closing) Tags</h2>
+    <p>Standalone or self-closing tags do not have a closing tag.  
+       They are used for elements that don't wrap content, like inserting a line break or image.  
+       These tags are written with a single tag and often include attributes.  
+       You can just place them where needed without closing.
+    </p>
+    <div class="example">
+        <p>This is line one.<br>This is line two after a break.</p>
+        <img src="myimage.jpg" width="200" height="150" alt="Sample image">
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check Positive or Negative</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 80px;
+      background: #f4f6f8;
+    }
+    h2 {
+      color: #333;
+    }
+    input {
+      padding: 10px;
+      font-size: 16px;
+      border: 2px solid #333;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      margin-left: 10px;
+      font-size: 16px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .positive {
+      color: green;
+      text-shadow: 1px 1px 3px #aaa;
+    }
+    .negative {
+      color: red;
+      text-shadow: 1px 1px 3px #aaa;
+    }
+    .zero {
+      color: darkorange;
+      text-shadow: 1px 1px 3px #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Check Number is Positive or Negative</h2>
+  <input type="number" id="num" placeholder="Enter a number">
+  <button onclick="checkNumber()">Check</button>
+
+  <div id="result"></div>
+
+  <script>
+    function checkNumber() {
+      let num = document.getElementById("num").value;
+      let result = document.getElementById("result");
+
+      if (num > 0) {
+        result.textContent = num + " is Positive ✅";
+        result.className = "positive";
+      } 
+      else if (num < 0) {
+        result.textContent = num + " is Negative ❌";
+        result.className = "negative";
+      } 
+      else if (num == 0) {
+        result.textContent = "The number is Zero 🟠";
+        result.className = "zero";
+      } 
+      else {
+        result.textContent = "Please enter a valid number!";
+        result.className = "";
+      }
+    }
+  </script>
+
+</body>
+</html>

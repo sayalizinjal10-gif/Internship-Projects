@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table of 5</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #f9a8d4, #fcd34d);
+            color: #040404;
+            margin: 0;
+            padding: 0;
+        }
+        h2 {
+            margin-top: 30px;
+            font-size: 2rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+        table {
+            margin: 40px auto;
+            border-collapse: collapse;
+            background: rgba(255,255,255,0.9);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+        }
+        td {
+            border: 1px solid #ddd;
+            padding: 15px 25px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #444;
+            transition: 0.3s;
+        }
+        tr:nth-child(even) {
+            background-color: #ffe4e6;
+        }
+        tr:nth-child(odd) {
+            background-color: #fff5f5;
+        }
+        tr:hover td {
+            background-color: #f87171;
+            color: white;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <h2><u>Multiplication Table of 5</u></h2>
+    <table id="table5"></table>
+
+    <script>
+        let table = document.getElementById("table5");
+
+        for (let i = 1; i <= 10; i++) {
+            let row = table.insertRow();
+            let cell1 = row.insertCell(0);
+            let cell2 = row.insertCell(1);
+            let cell3 = row.insertCell(2);
+
+            cell1.innerHTML = `5`;
+            cell2.innerHTML = `× ${i}`;
+            cell3.innerHTML = `= ${5 * i}`;
+        }
+    </script>
+
+</body>
+</html>

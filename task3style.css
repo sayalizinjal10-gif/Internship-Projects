@@ -1,0 +1,18 @@
+.movie-title {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+#rolemodel-heading {
+    color: #800040;
+    text-decoration:none;
+}
+
+.rolemodel {
+    background-color: #fffafc;
+    border: 2px dashed #ff66b3;
+    padding: 20px;
+    border-radius: 10px;
+    width: 70%;
+    margin: 0 auto;
+}

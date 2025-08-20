@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Basics</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      background-color: white;
+      padding: 25px;
+      border-radius: 15px;
+      width: 85%;
+      max-width: 700px;
+      box-shadow: 0px 6px 20px rgba(0,0,0,0.3);
+      animation: fadeIn 1s ease-in-out;
+      text-align: center;
+    }
+
+    h1 {
+      background: linear-gradient(90deg, #cc0066, #ff6699);
+      color: white;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #cc0066;
+      margin-top: 30px;
+    }
+
+    .definition {
+      font-style: normal;
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .example {
+      background-color: #fff0f5;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: left;
+      font-family: monospace;
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 15px auto;
+      box-shadow: inset 0px 2px 8px rgba(0,0,0,0.1);
+      border: 1px solid #ff80ab;
+      width: 90%;
+    }
+
+    hr {
+      border: 1px solid #ff80ab;
+      margin: 20px auto;
+      width: 60%;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>✨ JavaScript Basics ✨</h1>
+
+    <h2>1. Arithmetic Operations</h2>
+    <p class="definition">Arithmetic operations are mathematical calculations like addition, subtraction, multiplication, and division in JavaScript.</p>
+    <div class="example">
+      let a = 10;<br>
+      let b = 5;<br>
+      console.log(a + b); // Addition<br>
+      console.log(a - b); // Subtraction<br>
+      console.log(a * b); // Multiplication<br>
+      console.log(a / b); // Division
+    </div>
+
+    <hr>
+
+    <h2>2. Variables</h2>
+    <p class="definition">Variables store data values and are declared using <code>var</code>, <code>let</code>, or <code>const</code> in JavaScript.</p>
+    <div class="example">
+      let name = "Khushi";<br>
+      const age = 20;<br>
+      console.log(name);<br>
+      console.log(age);
+    </div>
+
+    <hr>
+
+    <h2>3. If Statement</h2>
+    <p class="definition">An if statement checks a condition and executes a block of code if the condition is true.</p>
+    <div class="example">
+      let age = 18;<br>
+      if (age >= 18) {<br>
+        &nbsp;&nbsp;console.log("You are an adult.");<br>
+      }
+    </div>
+
+    <hr>
+
+    <h2>4. If-Else Statement</h2>
+    <p class="definition">An if-else statement provides two paths: one if the condition is true, and another if the condition is false.</p>
+    <div class="example">
+      let age = 16;<br>
+      if (age >= 18) {<br>
+        &nbsp;&nbsp;console.log("You are an adult.");<br>
+      } else {<br>
+        &nbsp;&nbsp;console.log("You are a minor.");<br>
+      }
+    </div>
+
+    <hr>
+
+    <h2>5. Loop Statement</h2>
+    <p class="definition">A loop statement executes a block of code repeatedly until a specified condition becomes false.</p>
+    <div class="example">
+      for (let i = 1; i <= 5; i++) {<br>
+        &nbsp;&nbsp;console.log("Number: " + i);<br>
+      }
+    </div>
+
+  </div>
+
+</body>
+</html>

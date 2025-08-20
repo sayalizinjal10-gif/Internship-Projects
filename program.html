@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Number Checker</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+        background-size: 400% 400%;
+        animation: gradientBG 12s ease infinite;
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+    .container {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        text-align: center;
+        width: 350px;
+        color: rgb(0, 0, 0);
+    }
+    h2 {
+        font-size: 28px;
+        background: linear-gradient(45deg, #ff6a00, #ee0979);
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+        from {text-shadow: 0 0 10px #ff6a00;}
+        to {text-shadow: 0 0 20px #ee0979;}
+    }
+    input {
+        width: 90%;
+        padding: 10px;
+        font-size: 16px;
+        border: 2px solid #00000080;
+        border-radius: 8px;
+        outline: none;
+        margin-bottom: 15px;
+        background: rgba(255, 255, 255, 0.1);
+        color: rgb(0, 0, 0);
+        text-align: center;
+    }
+    input::placeholder {
+        color: #850202;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        background: linear-gradient(45deg, #43cea2, #185a9d);
+        color: rgb(0, 0, 0);
+        border:black;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 0 10px #43cea2;
+    }
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px #43cea2;
+    }
+    #result {
+        margin-top: 15px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    .prime {color: #012717;}
+    .not-prime {color: #9b0505;}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>🔢 Prime Number Checker</h2>
+    <input type="number" id="number" placeholder="Enter number">
+    <br>
+    <button onclick="checkPrime()">Check</button>
+    <p id="result"></p>
+</div>
+
+<script>
+    function isPrime(num) {
+        if (num <= 1) return false;
+        for (let i = 2; i <= Math.sqrt(num); i++) {
+            if (num % i === 0) return false;
+        }
+        return true;
+    }
+
+    function checkPrime() {
+        let number = parseInt(document.getElementById("number").value);
+        let result = document.getElementById("result");
+
+        if (isNaN(number)) {
+            result.textContent = "⚠ Please enter a valid number.";
+            result.className = "";
+        } else if (isPrime(number)) {
+            result.textContent = number + " is a Prime Number ✅";
+            result.className = "prime";
+        } else {
+            result.textContent = number + " is NOT a Prime Number ❌";
+            result.className = "not-prime";
+        }
+    }
+</script>
+
+</body>
+</html>

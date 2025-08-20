@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pet Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .form-container {
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+    .form-container h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 6px;
+      color: #555;
+    }
+    input[type="text"],
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #ff6f61;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #e85c50;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>🐾 Pet Registration</h2>
+    <form action="save_pet.php" method="post">
+      <label>Pet Name:</label>
+      <input type="text" name="pet_name" required>
+
+      <label>Pet Type:</label>
+      <input type="text" name="pet_type" required placeholder="Dog, Cat, etc.">
+
+      <label>Age:</label>
+      <input type="number" name="age" required>
+
+      <label>Owner Name:</label>
+      <input type="text" name="owner_name" required>
+
+      <label>Phone:</label>
+      <input type="text" name="phone" required>
+
+      <button type="submit">Register Pet</button>
+    </form>
+  </div>
+</body>
+</html>

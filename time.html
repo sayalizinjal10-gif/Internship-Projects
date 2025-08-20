@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Date & Time</title>
+    <style>
+        body {
+            background-color: #ffe6f2;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+        h1 {
+            color: #cc0066;
+            text-shadow: 1px 1px 2px #ff99cc;
+        }
+        #datetime {
+            background-color: white;
+            display: inline-block;
+            padding: 15px 25px;
+            border-radius: 12px;
+            font-size: 20px;
+            font-weight: bold;
+            border: 2px solid #ff4da6;
+            box-shadow: 0 0 15px #ffb3d9;
+            color: #660033;
+        }
+        button {
+            margin-top: 20px;
+            background-color: #ff66b3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px #cc0052;
+        }
+        button:hover {
+            background-color: #ff3385;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>📅 Current Date & Time</h1>
+    <div id="datetime">Click the button to see Date & Time</div><br>
+    <button onclick="showDateTime()">Show Date & Time</button>
+
+    <script>
+        function showDateTime() {
+            let now = new Date();
+            document.getElementById("datetime").innerHTML = now.toString();
+        }
+    </script>
+
+</body>
+</html>

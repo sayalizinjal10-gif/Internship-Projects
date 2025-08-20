@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-5 Task 1: Introduction to JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f8ff;
+            margin: 20px;
+            color: #333;
+        }
+        table.heading-table {
+            margin: auto;
+            border-collapse: collapse;
+            background-color: #ffe6f0;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        table.heading-table th {
+            padding: 15px 40px;
+            font-size: 26px;
+            color: #08025c;
+            text-align: center;
+        }
+        h2 {
+            color: #004080;
+            border-bottom: 2px solid #004080;
+            padding-bottom: 5px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        .example {
+            background-color: #ffe6f0; /* Light Pink */
+            padding: 15px;
+            border-left: 4px solid #cc0066;
+            margin-top: 10px;
+            font-family: monospace;
+            border-radius: 8px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+        }
+        button {
+            background-color: #cc0066;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+        button:hover {
+            background-color: #99004d;
+        }
+        #demo {
+            font-weight: bold;
+            color: #cc0066;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Heading in a table -->
+    <table class="heading-table">
+        <tr>
+            <th>Introduction to JavaScript</th>
+        </tr>
+    </table>
+    <br>
+
+    <h2>What is JavaScript?</h2>
+    <p>JavaScript is a <strong>high-level, interpreted programming language</strong> used to make web pages interactive and dynamic. 
+       It was developed in <strong>1995</strong> by <em>Brendan Eich</em> and is one of the core technologies of the web, along with HTML and CSS.</p>
+
+    <h2>Features of JavaScript</h2>
+    <ul>
+        <li>Lightweight and fast</li>
+        <li>Cross-platform compatibility</li>
+        <li>Event-driven programming</li>
+        <li>Object-based scripting</li>
+        <li>Interpreted – no compilation required</li>
+    </ul>
+
+    <h2>Uses of JavaScript</h2>
+    <ul>
+        <li>Client-side scripting for interactivity</li>
+        <li>Server-side development using Node.js</li>
+        <li>Form validation</li>
+        <li>Animations and transitions</li>
+        <li>Real-time applications like chats and notifications</li>
+    </ul>
+
+    <h2>Applications of JavaScript</h2>
+    <ul>
+        <li>Web Development</li>
+        <li>Mobile App Development</li>
+        <li>Game Development</li>
+        <li>Server Applications</li>
+        <li>Machine Learning in browsers</li>
+        <li>Data Visualization</li>
+    </ul>
+
+    <h2>Example: Simple JavaScript</h2>
+    <div class="example">
+        &lt;button onclick="document.getElementById('demo').innerHTML='Hello, JavaScript!'"&gt;Click Me&lt;/button&gt;<br>
+        &lt;p id="demo"&gt;Click the button to see magic.&lt;/p&gt;
+    </div>
+
+    <button onclick="document.getElementById('demo').innerHTML='Hello, JavaScript!'">Click Me</button>
+    <p id="demo">Click the button to see magic.</p>
+
+</body>
+</html>

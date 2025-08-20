@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jQuery Flower Image Effects</title>
+<!-- jQuery CDN -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(120deg, #fe60a7, #ebb9ab);
+        text-align: center;
+        padding: 40px;
+        min-height: 100vh;
+    }
+    h1 {
+        color: rgb(0, 0, 0);
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+        font-size: 2.5em;
+        margin-bottom: 30px;
+    }
+    #myImage {
+        width: 220px;
+        border-radius: 15px;
+        margin: 20px auto;
+        display: block;
+        box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+        border: 5px solid white;
+        position: relative;
+        transition: transform 0.3s ease-in-out;
+    }
+    #myImage:hover {
+        transform: scale(1.05);
+    }
+    button {
+        margin: 6px;
+        padding: 10px 18px;
+        background: linear-gradient(135deg, #ff416c, #ff4b2b);
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        transition: 0.3s ease;
+    }
+    button:hover {
+        background: linear-gradient(135deg, #ff4b2b, #ff416c);
+        transform: translateY(-2px);
+    }
+</style>
+</head>
+<body>
+
+<h1>🌸 <u>jQuery Flower Image Effects</u> 🌸</h1>
+
+<!-- Flower image -->
+<img src="flower.jpg" id="myImage" alt="Flower">
+
+<!-- Buttons for effects -->
+<button id="hideBtn">Hide</button>
+<button id="showBtn">Show</button>
+<button id="slideUpBtn">Slide Up</button>
+<button id="slideDownBtn">Slide Down</button>
+<button id="fadeInBtn">Fade In</button>
+<button id="fadeOutBtn">Fade Out</button>
+<button id="animateBtn">Animate</button>
+
+<script>
+$(document).ready(function(){
+
+    // Hide and Show
+    $("#hideBtn").click(function(){
+        $("#myImage").hide();
+    });
+    $("#showBtn").click(function(){
+        $("#myImage").show();
+    });
+
+    // Slide Up and Slide Down
+    $("#slideUpBtn").click(function(){
+        $("#myImage").slideUp();
+    });
+    $("#slideDownBtn").click(function(){
+        $("#myImage").slideDown();
+    });
+
+    // Fade In and Fade Out
+    $("#fadeInBtn").click(function(){
+        $("#myImage").fadeIn();
+    });
+    $("#fadeOutBtn").click(function(){
+        $("#myImage").fadeOut();
+    });
+
+    // Animate (Left → Back to Center)
+    $("#animateBtn").click(function(){
+        $("#myImage").animate({
+            left: "-100px",
+            width: '300px',
+            opacity: 0.5
+        }, 1000).animate({
+            left: "0px",
+            width: '220px',
+            opacity: 1
+        }, 1000);
+    });
+
+});
+</script>
+
+</body>
+</html>

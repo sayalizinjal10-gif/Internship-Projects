@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade Identifier</title>
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  .card {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.2);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 350px;
+    animation: fadeIn 0.8s ease-in-out;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+  h2 {
+    color: #8e2de2;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+  input {
+    width: 80%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  button {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #8e2de2, #4a00e0);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+  }
+  button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #4a00e0, #8e2de2);
+  }
+  #result {
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.3s;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h2>📊 Grade Identifier 📊</h2>
+  <input type="number" id="percentage" placeholder="Enter your percentage">
+  <br>
+  <button onclick="checkGrade()">Check Grade</button>
+  <div id="result"></div>
+</div>
+
+<script>
+  function checkGrade() {
+    let percent = document.getElementById("percentage").value;
+    let resultDiv = document.getElementById("result");
+
+    if (percent === "") {
+      resultDiv.innerHTML = "⚠️ Please enter your percentage!";
+      resultDiv.style.color = "#ffcccb";
+      resultDiv.style.textShadow = "";
+    } else {
+      percent = parseFloat(percent);
+      let grade = "";
+      let color = "";
+      let shadow = "0 2px 5px rgba(0,0,0,0.3)";
+
+      if (percent >= 90) { 
+        grade = "A+ (Excellent)"; 
+        color = "darkred";  // Dark red for excellent
+        shadow = "";        // No shadow
+      }
+      else if (percent >= 80) { grade = "A (Very Good)"; color = "darkblue"; }
+      else if (percent >= 70) { grade = "B (Good)"; color = "#fff9c4"; }
+      else if (percent >= 60) { grade = "C (Average)"; color = "#ffe0b2"; }
+      else if (percent >= 50) { grade = "D (Pass)"; color = "#ffcc80"; }
+      else { grade = "F (Fail)"; color = "#ff9999"; }
+
+      resultDiv.innerHTML = "📌 Your Grade: " + grade;
+      resultDiv.style.color = color;
+      resultDiv.style.textShadow = shadow;
+    }
+  }
+</script>
+
+</body>
+</html>

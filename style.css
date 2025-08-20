@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f0f0; /* Neutral background */
+    padding: 20px;
+}
+
+.container {
+    background: linear-gradient(to bottom right, #ffccdd, #cce6ff); /* Slightly darker pink & blue */
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    padding: 25px;
+    max-width: 800px;
+    margin: auto;
+}
+
+
+/* Name heading */
+.name-heading {
+    text-align: center;
+    color: #cc0066; /* Dark pink */
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #444;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Line under name */
+.line-under-name {
+    border: none;
+    border-top: 2px solid black;
+    width: 60%;
+    margin: 0 auto 20px;
+}
+
+/* Section style */
+section {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 5px solid #cc99ff;
+    background-color: #fdfdfd;
+}
+
+/* Underline for each heading */
+.underlined {
+    color: #003366;
+    margin-top: 0;
+    text-decoration: underline;
+}
+
+/* Unordered list style */
+ul {
+    padding-left: 20px;
+}
+
+/* Bold only specific labels */
+strong {
+    font-weight: bold;
+}
+
+/* Horizontal lines */
+hr {
+    border: none;
+    border-top: 1px solid #999;
+    margin: 30px 0;
+}
+
+/* Bottom note */
+.note {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+}

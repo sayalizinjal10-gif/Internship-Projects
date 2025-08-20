@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Days of the Week - Switch Case</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #9dd6fa, #fac7b9);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .container {
+        background: rgb(242, 149, 186),rgb(240, 171, 159);
+        backdrop-filter: blur(12px);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        width: 350px;
+        animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    h1 {
+        color: #d20105;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    p {
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 10px;
+    }
+    input {
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 8px;
+        border: 2px solid #ff4e50;
+        width: 80%;
+        outline: none;
+        text-align: center;
+        transition: 0.3s;
+        background: #fff;
+        color: #333;
+    }
+    input:focus {
+        border-color: #ff758c;
+        box-shadow: 0 0 10px rgba(255, 78, 80, 0.7);
+    }
+    button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 8px;
+        background: linear-gradient(135deg, #ff4e50, #ff7eb3);
+        color: rgb(0, 0, 0);
+        border: none;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+    }
+    button:hover {
+        transform: scale(1.07);
+        box-shadow: 0 5px 15px rgba(255, 78, 80, 0.6);
+    }
+    #result {
+        margin-top: 20px;
+        font-size: 20px;
+        font-weight: bold;
+        color: #840505;
+        text-shadow: 0 0 5px #ff758c, 0 0 10px #ff4e50, 0 0 15px #ff4e50;
+        animation: glow 1s infinite alternate;
+    }
+    @keyframes glow {
+        from { text-shadow: 0 0 5px #ff758c, 0 0 10px #ff4e50, 0 0 15px #ff4e50; }
+        to { text-shadow: 0 0 10px #ff4e50, 0 0 20px #ff758c, 0 0 25px #ff4e50; }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>⭐ Days of the Week</h1>
+    <p>Enter a number (1 - 7):</p>
+    <input type="number" id="dayNumber" min="1" max="7" placeholder="e.g., 3">
+    <br>
+    <button onclick="showDay()">Show Day</button>
+    <p id="result"></p>
+</div>
+
+<script>
+function showDay() {
+    let day = parseInt(document.getElementById("dayNumber").value);
+    let dayName;
+
+    switch(day) {
+        case 1:
+            dayName = "🌞 Sunday";
+            break;
+        case 2:
+            dayName = "💼 Monday";
+            break;
+        case 3:
+            dayName = "📚 Tuesday";
+            break;
+        case 4:
+            dayName = "🌿 Wednesday";
+            break;
+        case 5:
+            dayName = "🎯 Thursday";
+            break;
+        case 6:
+            dayName = "🎉 Friday";
+            break;
+        case 7:
+            dayName = "🍿 Saturday";
+            break;
+        default:
+            dayName = "❌ Invalid! Please enter 1 - 7.";
+    }
+
+    document.getElementById("result").textContent = dayName;
+}
+</script>
+
+</body>
+</html>

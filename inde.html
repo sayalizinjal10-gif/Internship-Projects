@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Driving License Application Form</title>
+  <link rel="stylesheet" href="style4.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="form-container">
+    <h2><u>Driving License Application</u></h2>
+    <form action="#" method="post" id="licenseForm">
+
+      <table>
+        <tbody>
+          <tr>
+            <td><label for="fullName">Full Name</label></td>
+            <td><input type="text" id="fullName" name="fullName" placeholder="Enter full name" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="dob">Date of Birth</label></td>
+            <td><input type="date" id="dob" name="dob" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="gender">Gender</label></td>
+            <td>
+              <select id="gender" name="gender" required>
+                <option value="" disabled selected>Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="address">Address</label></td>
+            <td><textarea id="address" name="address" rows="3" placeholder="Enter address" required></textarea></td>
+          </tr>
+
+          <tr>
+            <td><label for="email">Email ID</label></td>
+            <td><input type="email" id="email" name="email" placeholder="example@mail.com" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="phone">Phone Number</label></td>
+            <td><input type="tel" id="phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="licenseType">License Type</label></td>
+            <td>
+              <select id="licenseType" name="licenseType" required>
+                <option value="" disabled selected>Select License Type</option>
+                <option value="two-wheeler">Two Wheeler</option>
+                <option value="four-wheeler">Four Wheeler</option>
+                <option value="commercial">Commercial Vehicle</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="experience">Driving Experience (years)</label></td>
+            <td><input type="number" id="experience" name="experience" min="0" max="50" placeholder="0" required /></td>
+          </tr>
+
+          <tr>
+            <td colspan="2" class="submit-row">
+              <button type="submit">Submit Application</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+    </form>
+  </div>
+
+</body>
+</html>
